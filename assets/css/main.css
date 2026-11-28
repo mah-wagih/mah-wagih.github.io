@@ -4905,3 +4905,7 @@ summary:focus-visible {
 .logo-strip.initiatives { justify-content: center; }
 .logo-strip.initiatives figure { text-align: center; }
 .logo-strip.initiatives img { margin: 0 auto; object-position: center; }
+@media screen and (min-width: 981px) {
+  .logo-strip.initiatives figure { width: 15rem; }
+  .logo-strip.initiatives img { height: 6rem; }
+}
