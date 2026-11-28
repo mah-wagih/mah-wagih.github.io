@@ -4799,7 +4799,7 @@ input, select, textarea {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: center;
+  justify-content: flex-start;
   gap: 2rem 3rem;
   margin: 2rem 0 2.5rem;
 }
@@ -4909,3 +4909,6 @@ summary:focus-visible {
   .logo-strip.initiatives figure { width: 15rem; }
   .logo-strip.initiatives img { height: 6rem; }
 }
+
+/* Highlighted publication graphics: rounded squares */
+.paper-thumb { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 1rem; }
