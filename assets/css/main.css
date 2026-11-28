@@ -4912,3 +4912,13 @@ summary:focus-visible {
 
 /* Highlighted publication graphics: rounded squares */
 .paper-thumb { display: block; width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; border-radius: 1rem; }
+
+/* Funder logos: sized so four fit per row */
+.logo-strip:not(.initiatives) { gap: 1.75rem 2.25rem; }
+.logo-strip:not(.initiatives) img { height: 5rem; max-width: 12rem; }
+@media screen and (max-width: 980px) {
+  .logo-strip:not(.initiatives) img { height: 4.5rem; max-width: 11rem; }
+}
+@media screen and (max-width: 480px) {
+  .logo-strip:not(.initiatives) img { height: 3.5rem; max-width: 9rem; }
+}
